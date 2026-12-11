@@ -4,22 +4,23 @@ version: 0.2
 phases:
   install:
     commands:
-      - echo "Installing dependencies"
+      - echo "Install phase"
 
   pre_build:
     commands:
-      - echo "Starting pre-build phase"
+      - echo "Pre-build phase"
 
   build:
     commands:
-      - echo "Building application"
-      - test -s index.html
+      - echo "Build started"
+      - test -s cp-cb-cd/index.html
 
   post_build:
     commands:
       - echo "Build completed"
 
 artifacts:
+  base-directory: cp-cb-cd
   files:
     - index.html
     - appspec.yml
